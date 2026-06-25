@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zivora</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#0f172a,#1e3a8a);
+    color:white;
+}
+
+/* Navbar */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 10%;
+}
+
+.logo{
+    font-size:2rem;
+    font-weight:bold;
+}
+
+.logo span{
+    color:#60a5fa;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+}
+
+/* Hero */
+.hero{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:85vh;
+    padding:20px;
+}
+
+.hero-box{
+    width:100%;
+    max-width:1000px;
+    background:rgba(255,255,255,0.1);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,0.2);
+    border-radius:25px;
+    padding:60px;
+    text-align:center;
+}
+
+.hero-box h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.hero-box p{
+    color:#d1d5db;
+    font-size:1.2rem;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    border-radius:50px;
+    text-decoration:none;
+    background:#60a5fa;
+    color:white;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+/* Stats */
+.stats{
+    display:flex;
+    justify-content:center;
+    gap:50px;
+    margin-top:50px;
+    flex-wrap:wrap;
+}
+
+.stat h2{
+    color:#60a5fa;
+    font-size:2rem;
+}
+
+.stat p{
+    color:#cbd5e1;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:20px;
+    color:#cbd5e1;
+}
+
+@media(max-width:768px){
+
+.hero-box{
+    padding:30px;
+}
+
+.hero-box h1{
+    font-size:2.5rem;
+}
+
+.stats{
+    gap:25px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Zi<span>vora</span></div>
+
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+
+    <div class="hero-box">
+
+        <h1>Build. Launch. Grow.</h1>
+
+        <p>
+            Empower your business with beautiful digital experiences
+            and innovative solutions designed for the future.
+        </p>
+
+        <a href="#" class="btn">Start Your Journey</a>
+
+        <div class="stats">
+
+            <div class="stat">
+                <h2>10K+</h2>
+                <p>Customers</p>
+            </div>
+
+            <div class="stat">
+                <h2>500+</h2>
+                <p>Projects</p>
+            </div>
+
+            <div class="stat">
+                <h2>99%</h2>
+                <p>Satisfaction</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Zivora. Crafted with Passion.
+</footer>
+
+</body>
+</html>
